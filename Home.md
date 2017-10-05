@@ -4,9 +4,10 @@ WIP
 
 # Welcome to the AndroidThings_Pi3_ESP8266 wiki!
 
-— 1. Overview of project
-— 2. Installing Android Studio 
-— 3. Setup Raspberry Pi 3
+- 1. Overview of project
+- 2. Installing Android Studio 
+- 3. Setup Raspberry Pi 3
+- 4. Creating the first android studio project
 
 # 1. OVERVIEW OF PROJECT
 
@@ -26,8 +27,40 @@ Download from [Developer Android](https://developer.android.com/studio/index.htm
 
 - 2. Then we need to click in **Create a Starter Build**
 
+- Using default populated data, just click in create build configuration
 
-We would need to create a new project in Android Studio, we must target . You can use the template provided by android things web page too https://github.com/androidthings/new-project-template
+![Create Build Configuration](https://raw.githubusercontent.com/AkilOmmar/AndroidThings_Pi3_ESP8266/master/doc/images/CreateBundle_EmptyBundle.png)
+
+- Click in Download now and will start building , don't panic it may need a couple of minutes to finish, after finished a Zip file will be downloaded (Around 270 MB), and will have a name acording to your project including some Build Number, Date, etc. Example: *Raspberry Pi 3 with ESP8266_Raspberry Pi 3_0_OIR1.170720.017_userdebug_build.zip*
+
+![Create Build Configuration](https://raw.githubusercontent.com/AkilOmmar/AndroidThings_Pi3_ESP8266/master/doc/images/CreateBundle_BundleCreated_ReadyToDownload.png)
+
+- This is the file you will need to load into your raspberry pi 3 micro sd card. In order to do this you will need to follow the instructions from raspberry pi webpage in [Installing Images Using Windows](https://www.raspberrypi.org/documentation/installation/installing-images/windows.md)
+
+Basically you need to have Wind32DiskImager to prepare the microSD and flash in there the image you downloaded (Inside the zip file)
+
+- After this you can insert the microSD into your Raspberry Pi 3 and turn it on. If everything went ok, you should see the Android Things Logo in the screen and the Pi will be ready to connect to it.
+
+![Android Things Logo On Raspberry](https://raw.githubusercontent.com/AkilOmmar/AndroidThings_Pi3_ESP8266/master/doc/images/AndroidThins_ImageOnRaspberryPi3.jpg)
+
+- Now if you connect a Ethernet cable you can have the IP displayed in the screen and you can connect to it. In my case i will be in the need to use WiFi, so i require to execute the following commands.
+
+    adb shell am startservice -n com.google.wifisetup/.WifiSetupService -a WifiSetupService.Connect -e ssid MyWiFiName -e passphrase  MyPassword
+
+# 4. Create first Android Studio Project
+
+You can use the template provided by android things web page too [New Project Template](https://github.com/androidthings/new-project-template)
+
+We would need to create a new project in Android Studio, we must target to meet the following requirements:
+
+- Update your SDK tools to version 25.0.3 or higher The updated SDK tools enable you to build and test apps for Things.
+- Update your SDK with Android 8.0 (API 26) or higher The updated platform version provides new APIs for Things apps.
+- Create or update your app project In order to access new APIs for Things, you must create a project or modify an existing project that targets Android 8.0 (API level 26) or higher.
+
+I will create a new project, without using the template, to understand more deeply the changes you need to apply to make it work.
+
+So first
+
 
 
 
