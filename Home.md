@@ -21,13 +21,12 @@ Download from [Developer Android](https://developer.android.com/studio/index.htm
 
 # 3. Setup Raspberry Pi 3
 
-- 1. First we need to create a project in the Android Things Console targeting the Raspberry 3 in [Android Things Console](https://partner.android.com/things/console/)
+- First we need to create a project in the Android Things Console targeting the Raspberry 3 in [Android Things Console](https://partner.android.com/things/console/)
 
 ![Android Things Console Pi3 Project](https://raw.githubusercontent.com/AkilOmmar/AndroidThings_Pi3_ESP8266/master/doc/images/AndroidThingsConsole_Pi3Project.png)
 
-- 2. Then we need to click in **Create a Starter Build**
-
-- Using default populated data, just click in create build configuration
+- Then we need to click in **Create a Starter Build**
+Using default populated data, just click in create build configuration
 
 ![Create Build Configuration](https://raw.githubusercontent.com/AkilOmmar/AndroidThings_Pi3_ESP8266/master/doc/images/CreateBundle_EmptyBundle.png)
 
