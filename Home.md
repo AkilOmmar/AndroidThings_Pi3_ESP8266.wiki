@@ -44,7 +44,7 @@ Basically you need to have Wind32DiskImager to prepare the microSD and flash in 
 
 - Now if you connect a Ethernet cable you can have the IP displayed in the screen and you can connect to it. In my case i will be in the need to use WiFi, so i require to execute the following commands.
 
-	adb shell am startservice -n com.google.wifisetup/.WifiSetupService -a WifiSetupService.Connect -e ssid MyWiFiName -e passphrase  MyPassword
+		adb shell am startservice -n com.google.wifisetup/.WifiSetupService -a WifiSetupService.Connect -e ssid MyWiFiName -e passphrase  MyPassword
 
 # 4. Create first Android Studio Project
 
@@ -150,9 +150,9 @@ You can use the template provided by android things web page too [New Project Te
 
 
 3. Now we can build the project
-4. To install into the Raspberry pi 3, we must  
+4. To install into the Raspberry pi 3, first connect the raspberry Pi to your laptop using the USB, then we must click in Run and when device selection prompts select the raspberry one.
 
 
 # ANNEX
 ## Drivers for Sensors to use in the Raspberry Pi 3
-There is a small number of sensors working with this Android Things but we hope it continues growing, you can take a look at the currently available in ![Android Things Contribution Drivers](https://github.com/androidthings/contrib-drivers)
+There is a small number of sensors working with this Android Things but we hope it continues growing, you can take a look at the currently available in [Android Things Contribution Drivers](https://github.com/androidthings/contrib-drivers)
