@@ -56,9 +56,15 @@ We would need to create a new project in Android Studio, we must target to meet 
 - Update your SDK with Android 8.0 (API 26) or higher The updated platform version provides new APIs for Things apps.
 - Create or update your app project In order to access new APIs for Things, you must create a project or modify an existing project that targets Android 8.0 (API level 26) or higher.
 
-I will create a new project, without using the template, to understand more deeply the changes you need to apply to make it work.
+- I will create a new project, without using the template, to understand more deeply the changes you need to apply to make it work.
 
-So first
+ - So first we open Android Studio and click in start a new Android Studio Project
+ - Then populate Application Name, Company Domain, Package name and project location. I Included c++ support.
+ - Next , in the Phone and Table section select the API 26 or higher, which is the required for Android Things.
+ - Next, an empty activity will do with any name, will be good to leave it as MainActivity
+ - Next the c++ standard, you can select the newest one in my case i select c++11 with exceptions support and runtime type information support, click Finish and wait until the new project is created.
+
+
 
 
 
