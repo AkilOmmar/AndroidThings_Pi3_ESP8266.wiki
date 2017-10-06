@@ -44,7 +44,7 @@ Basically you need to have Wind32DiskImager to prepare the microSD and flash in 
 
 - Now if you connect a Ethernet cable you can have the IP displayed in the screen and you can connect to it. In my case i will be in the need to use WiFi, so i require to execute the following commands.
 
-		adb shell am startservice -n com.google.wifisetup/.WifiSetupService -a WifiSetupService.Connect -e ssid MyWiFiName -e passphrase  MyPassword
+	adb shell am startservice -n com.google.wifisetup/.WifiSetupService -a WifiSetupService.Connect -e ssid MyWiFiName -e passphrase  MyPassword
 
 # 4. Create first Android Studio Project
 
@@ -70,34 +70,42 @@ You can use the template provided by android things web page too [New Project Te
 
 1.  First we need to do some changes in our AndroidManifest.xml
 
-		<?xml version="1.0" encoding="utf-8"?>
-		<manifest xmlns:android="http://schemas.android.com/apk/res/android"
-			package="com.akilommar.templatebasicsfor_androidthings">
+	<?xml version="1.0" encoding="utf-8"?>
+	<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+		package="com.akilommar.templatebasicsfor_androidthings">
 
-			<!--1.  We need to specify tp use the android things library -->
-			<uses-library android:name="com.google.android.things"/>
+		<!--1.  We need to specify tp use the android things library -->
+		<uses-library android:name="com.google.android.things"/>
 
-			<application
-				android:allowBackup="true"
-				android:icon="@mipmap/ic_launcher"
-				android:label="@string/app_name"
-				android:roundIcon="@mipmap/ic_launcher_round"
-				android:supportsRtl="true"
-				android:theme="@style/AppTheme">
-				<activity android:name=".MainActivity">
-					<intent-filter>
-						<action android:name="android.intent.action.MAIN" />
+		<application
+			android:allowBackup="true"
+			android:icon="@mipmap/ic_launcher"
+			android:label="@string/app_name"
+			android:roundIcon="@mipmap/ic_launcher_round"
+			android:supportsRtl="true"
+			android:theme="@style/AppTheme">
+			<activity android:name=".MainActivity">
+				<!-- Launch activity as default from Android Studio -->
+				<intent-filter>
+					<action android:name="android.intent.action.MAIN" />
+					<category android:name="android.intent.category.LAUNCHER" />
+				</intent-filter>
+				<!--2.  We need to add this filter to make to autostart on boot by default in main when
+				 Android Things starts (IOT_LAUNCHER)-->
+				<intent-filter>
+					<action android:name="android.intent.action.MAIN"/>
+					<category android:name="android.intent.category.IOT_LAUNCHER"/>
+					<category android:name="android.intent.category.DEFAULT"/>
+				</intent-filter>
+			</activity>
+		</application>
 
-						<category android:name="android.intent.category.LAUNCHER" />
-					</intent-filter>
-					<!--2.  We need to add this filter to make to autostart by default in main when
-					 Android Things starts (IOT_LAUNCHER)-->
-					<intent-filter>
-						<action android:name="android.intent.action.MAIN"/>
-						<category android:name="android.intent.category.IOT_LAUNCHER"/>
-						<category android:name="android.intent.category.DEFAULT"/>
-					</intent-filter>
-				</activity>
-			</application>
+	</manifest>
 
-		</manifest>
+2. Now we can build the project
+3. To install into the Raspberry pi 3, we must  
+
+
+# ANNEX
+## Drivers for Sensors to use in the Raspberry Pi 3
+There is a small number of sensors working with this Android Things but we hope it continues growing, you can take a look at the currently available in ![Android Things Contribution Drivers](https://github.com/androidthings/contrib-drivers)
