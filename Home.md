@@ -44,7 +44,7 @@ Basically you need to have Wind32DiskImager to prepare the microSD and flash in 
 
 - Now if you connect a Ethernet cable you can have the IP displayed in the screen and you can connect to it. In my case i will be in the need to use WiFi, so i require to execute the following commands.
 
-    adb shell am startservice -n com.google.wifisetup/.WifiSetupService -a WifiSetupService.Connect -e ssid MyWiFiName -e passphrase  MyPassword
+		adb shell am startservice -n com.google.wifisetup/.WifiSetupService -a WifiSetupService.Connect -e ssid MyWiFiName -e passphrase  MyPassword
 
 # 4. Create first Android Studio Project
 
