@@ -70,6 +70,34 @@ You can use the template provided by android things web page too [New Project Te
 
 1.  First we need to do some changes in our AndroidManifest.xml
 
+		<?xml version="1.0" encoding="utf-8"?>
+		<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+			package="com.akilommar.templatebasicsfor_androidthings">
 
+			<!--1.  We need to specify tp use the android things library -->
+			<uses-library android:name="com.google.android.things"/>
 
+			<application
+				android:allowBackup="true"
+				android:icon="@mipmap/ic_launcher"
+				android:label="@string/app_name"
+				android:roundIcon="@mipmap/ic_launcher_round"
+				android:supportsRtl="true"
+				android:theme="@style/AppTheme">
+				<activity android:name=".MainActivity">
+					<intent-filter>
+						<action android:name="android.intent.action.MAIN" />
 
+						<category android:name="android.intent.category.LAUNCHER" />
+					</intent-filter>
+					<!--2.  We need to add this filter to make to autostart by default in main when
+					 Android Things starts (IOT_LAUNCHER)-->
+					<intent-filter>
+						<action android:name="android.intent.action.MAIN"/>
+						<category android:name="android.intent.category.IOT_LAUNCHER"/>
+						<category android:name="android.intent.category.DEFAULT"/>
+					</intent-filter>
+				</activity>
+			</application>
+
+		</manifest>
