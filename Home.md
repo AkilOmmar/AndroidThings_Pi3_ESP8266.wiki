@@ -50,21 +50,25 @@ Basically you need to have Wind32DiskImager to prepare the microSD and flash in 
 
 You can use the template provided by android things web page too [New Project Template](https://github.com/androidthings/new-project-template)
 
-We would need to create a new project in Android Studio, we must target to meet the following requirements:
+- We would need to create a new project in Android Studio, we must target to meet the following requirements:
 
-- Update your SDK tools to version 25.0.3 or higher The updated SDK tools enable you to build and test apps for Things.
-- Update your SDK with Android 8.0 (API 26) or higher The updated platform version provides new APIs for Things apps.
-- Create or update your app project In order to access new APIs for Things, you must create a project or modify an existing project that targets Android 8.0 (API level 26) or higher.
+ 1. Update your SDK tools to version 25.0.3 or higher The updated SDK tools enable you to build and test apps for Things.
+ 2. Update your SDK with Android 8.0 (API 26) or higher The updated platform version provides new APIs for Things apps.
+ 3. Create or update your app project In order to access new APIs for Things, you must create a project or modify an existing project that targets Android 8.0 (API level 26) or higher.
 
 - I will create a new project, without using the template, to understand more deeply the changes you need to apply to make it work.
 
- - So first we open Android Studio and click in start a new Android Studio Project
- - Then populate Application Name, Company Domain, Package name and project location. I Included c++ support.
- - Next , in the Phone and Table section select the API 26 or higher, which is the required for Android Things.
- - Next, an empty activity will do with any name, will be good to leave it as MainActivity
- - Next the c++ standard, you can select the newest one in my case i select c++11 with exceptions support and runtime type information support, click Finish and wait until the new project is created.
+ 1. So first we open Android Studio and click in start a new Android Studio Project
+ 2. Then populate Application Name, Company Domain, Package name and project location. I Included c++ support.
+ 3. Next , in the Phone and Table section select the API 26 or higher, which is the required for Android Things.
+ 4. Next, an empty activity will do with any name, will be good to leave it as MainActivity
+ 5. Next the c++ standard, you can select the newest one in my case i select c++11 with exceptions support and runtime type information support, click Finish and wait until the new project is created.
 
+![New Android Project Without Changes for Android Things](https://raw.githubusercontent.com/AkilOmmar/AndroidThings_Pi3_ESP8266/master/doc/images/AndroidStudio_InitialProject_BeforeChangesForThings.png)
 
+- Once you have your project ready to work, we will need to do some tuning to make it able to work with Android Things.
+
+1.  First we need to do some changes in our AndroidManifest.xml
 
 
 
