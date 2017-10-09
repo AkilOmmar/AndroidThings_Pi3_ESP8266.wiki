@@ -42,7 +42,9 @@ Basically you need to have Wind32DiskImager to prepare the microSD and flash in 
 
 ![Android Things Logo On Raspberry](https://raw.githubusercontent.com/AkilOmmar/AndroidThings_Pi3_ESP8266/master/doc/images/AndroidThins_ImageOnRaspberryPi3.jpg)
 
-- You need to connect a Ethernet cable to your raspberry pi so you can get the IP to connect in the screen 
+- You need to connect a Ethernet cable to your raspberry pi so you can get the IP to connect in the screen. You can try a ping to see if the raspberry is reachable throught the network as expected.
+
+![Android Things Ethernet IP On Raspberry](https://raw.githubusercontent.com/AkilOmmar/AndroidThings_Pi3_ESP8266/master/doc/images/AndroidThings_Rapsberry_Ethernet_IP.jpg)
 
 - After you have the ip you can connect to the raspsberry pi and configure the WiFi module to avoid the need of ethernet cable, so you need to execute the following commands.
 
