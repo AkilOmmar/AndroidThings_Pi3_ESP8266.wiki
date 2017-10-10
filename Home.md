@@ -152,8 +152,8 @@ You can use the template provided by android things web page too [New Project Te
 
 2. Then we need to update the build.gradle (Module: app) file to include a dependency to Android Things devpreview (We might need to change this in the future once the release is done)
 
-	apply plugin: 'com.android.application'
 
+		apply plugin: 'com.android.application'
 		android {
 			compileSdkVersion 26
 			buildToolsVersion "26.0.2"
