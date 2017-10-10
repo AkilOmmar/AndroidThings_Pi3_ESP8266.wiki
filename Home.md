@@ -102,9 +102,13 @@ Replace for valid one:
 		10-10 00:30:26.502   392   464 D WifiConfigStore: Writing to stores completed in
 		 15 ms.
 
-So now to be sure just turn off the Raspberry PI, unplug the ethernet cable, and turn on the Raspberry PI. You will see the connection is still done with a new IP an
+So now to be sure just need to reboot the Raspberry Pi
 
-*Toubleshoting: If suddenly the android things seems like is not booting/running in your raspberry after some changes. You may need to create another build using [Android Things Console](https://partner.android.com/things/console/) and upload the iso file into the microSD again.*
+		adb shell reboot -p
+
+After the reboot is ready unplug the ethernet cable and the wifi should be connected and an ip ready for connection.
+
+*Toubleshoting: If suddenly the android things seems like is not booting/running in your raspberry after some changes. You may need to create another build using [Android Things Console](https://partner.android.com/things/console/) for a previus version (example 0.5.0-devpreview instead of 0.5.1-devpreview) and upload the iso file into the microSD again. Or wait for a new devpreview release with some fixes*
 
 # 4. Create first Android Studio Project
 
