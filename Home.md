@@ -2,9 +2,9 @@
 
 - 1 Overview of project
 - 2 Setup Of Basics
- - 1 Installing Android Studio 
- - 2 Setup Raspberry Pi 3
- - 3 Creating the first android studio project
+	- 2.1 Installing Android Studio 
+	- 2.2 Setup Raspberry Pi 3
+	- 2.3 Creating the first android studio project
 - 3 Work In Progress
 - Annex
 
