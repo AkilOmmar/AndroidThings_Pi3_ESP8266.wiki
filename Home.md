@@ -52,7 +52,7 @@ To connect to the device in android studio, click in SDK Manager and go to the S
 
 Open a CMD/Bash/PowerShell and go to the Android SDK Location
 
-		cd C:\Users\gdlommen\AppData\Local\Android\Sdk\platform-tools
+		cd C:\Users\MyUser\AppData\Local\Android\Sdk\platform-tools
 
 In this path you must see the adb.exe tool, which is the [android debug bridge](http://www.vogella.com/tutorials/AndroidCommandLine/article.html). Lets try a basic test which is to connect to the rapsberry pi IP we took from the android things screen.
 
