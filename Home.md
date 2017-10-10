@@ -56,21 +56,23 @@ Open a CMD/Bash/PowerShell and go to the Android SDK Location
 
 In this path you must see the adb.exe tool, which is the [android debug bridge](http://www.vogella.com/tutorials/AndroidCommandLine/article.html). Lets try a basic test which is to connect to the rapsberry pi IP we took from the android things screen.
 
-		adb.exe connect IP-address
+		.\adb.exe connect IP-address
 
 You get a response of that command as : connected to IP-address:5555
 
 The following command will configure you Raspberry Wifi Module to connect to MyWiFiName@MyPassword.
-		adb.exeshell am startservice -n com.google.wifisetup/.WifiSetupService -a WifiSetupService.Reset
-		adb.exe shell am startservice -n com.google.wifisetup/.WifiSetupService -a WifiSetupService.Connect -e ssid MyWiFiName -e passphrase MyPassword
+
+		.\adb.exe shell am startservice -n com.google.wifisetup/.WifiSetupService -a WifiSetupService.Reset
+
+		.\adb.exe shell am startservice -n com.google.wifisetup/.WifiSetupService -a WifiSetupService.Connect -e ssid MyWiFiName -e passphrase MyPassword
 
 any troubleshooting can be done using the following command.
 
-		adb logcat | findstr "Wifi"
+		.\adb.exe logcat | findstr "Wifi"
 
 With this command you can clear logcat in case is required.
 
-		adb logcat -c
+		.\adb.exe  logcat -c
 
 So a basic sucessfull run in the CMD can look like this:
 
@@ -84,9 +86,9 @@ So a basic sucessfull run in the CMD can look like this:
 	10-10 15:52:42.181  1489  1489 V WifiWatcher: SSID changed: "MyWifi-SSID"
 	10-10 15:52:42.182  1489  1556 I WifiConfigurator: Successfully connected to MyWifi-SSID
 
-So now to allow the wifi to connect just unplug the ethernet cable and wait for the Wifi to connect (you may need to reboot the Raspberry Pi)
+So now to allow the wifi to connect instead of ethernet, just unplug the ethernet cable and wait for the Wifi to connect and display IP on screen (you may need to reboot the Raspberry Pi)
 
-		adb shell reboot -p
+		.\adb.exe shell reboot -p
 
 Once the wifi connection is done you will see a screen like the following.
 
