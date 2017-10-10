@@ -60,6 +60,8 @@ In this path you must see the adb.exe tool, which is the [android debug bridge](
 
 You get a response of that command as : connected to IP-address:5555
 
+The following command will configure you Raspberry Wifi Module to connect to MyWiFiName@MyPassword.
+
 		adb.exe shell am startservice -n com.google.wifisetup/.WifiSetupService -a WifiSetupService.Connect -e ssid MyWiFiName -e passphrase MyPassword
 
 any troubleshooting can be done using the following command.
