@@ -222,8 +222,19 @@ You can use the template provided by android things web page too [New Project Te
 
 ![Android Run Connected Pi3](https://raw.githubusercontent.com/AkilOmmar/AndroidThings_Pi3_ESP8266/master/doc/images/AndroidStudio/RunApp_Pi3Connected.png)
 
-9. So just click ok to run your app
+9. So just click ok to run your app.
 
+In case you got this error: 
+
+		Error running app: Instant Run requires 'Tools | Android | Enable ADB integration' to be enabled.
+
+Just click in Tool --> Android --> Enable ADB Integration
+
+Be sure all the time the pi3 is displayed in the Android Device Monitor all the time, if connection is lost reconnect before you can run the app.
+
+So the basic "Hello World" running in the raspberry Pi 3 looks like the following.
+
+![Hello World Running on Pi3](https://raw.githubusercontent.com/AkilOmmar/AndroidThings_Pi3_ESP8266/master/doc/images/AndroidStudio/HelloWorld_runningPi3.jpg)
 
 # ANNEX
 ## Drivers for Sensors to use in the Raspberry Pi 3
