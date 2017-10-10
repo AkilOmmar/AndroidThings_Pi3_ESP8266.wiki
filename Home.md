@@ -48,7 +48,59 @@ Basically you need to have Wind32DiskImager to prepare the microSD and flash in 
 
 - After you have the ip you can connect to the raspsberry pi and configure the WiFi module to avoid the need of ethernet cable, so you need to execute the following commands.
 
-		adb shell am startservice -n com.google.wifisetup/.WifiSetupService -a WifiSetupService.Connect -e ssid MyWiFiName -e passphrase  MyPassword
+To connect to the device in android studio, click in SDK Manager and go to the SDK Tools tab and make sure the Android SDK Platform Tools is installed (should be installed by default, but better be sure). Take note of the Android SDK Location in my case *C:\Users\gdlommen\AppData\Local\Android\Sdk*
+
+Open a CMD/Bash/PowerShell and go to the Android SDK Location
+
+		cd C:\Users\gdlommen\AppData\Local\Android\Sdk\platform-tools
+
+In this path you must see the adb.exe tool, which is the [android debug bridge](http://www.vogella.com/tutorials/AndroidCommandLine/article.html). Lets try a basic test which is to connect to the rapsberry pi IP we took from the android things screen.
+
+		adb.exe connect IP-address
+
+You get a response of that command as : connected to IP-address:5555
+
+		adb.exe shell am startservice -n com.google.wifisetup/.WifiSetupService -a WifiSetupService.Connect -e ssid MyWiFiName -e passphrase MyPassword
+
+any troubleshooting can be done using the following command.
+
+		adb logcat | findstr "Wifi"
+
+With this command you can clear logcat in case is required.
+
+		adb logcat -c
+
+So a basic sucessfull run in the CMD can look like this:
+
+Replace for valid one:
+ 		C:\Users\gdlommen\AppData\Local\Android\sdk\platform-tools>adb logcat -c
+
+		C:\Users\gdlommen\AppData\Local\Android\sdk\platform-tools>adb.exe shell am star
+		tservice -n com.google.wifisetup/.WifiSetupService -a WifiSetupService.Connect -
+		e ssid MyWiFiName -e passphrase MyPassword
+		Starting service: Intent { act=WifiSetupService.Connect cmp=com.google.wifisetup
+		/.WifiSetupService (has extras) }
+
+		C:\Users\gdlommen\AppData\Local\Android\sdk\platform-tools>adb logcat | findstr
+		"Wifi"
+		10-10 00:30:26.453  1403  1403 D WifiSetupService: onStartCommand(Intent { act=W
+		ifiSetupService.Connect cmp=com.google.wifisetup/.WifiSetupService (has extras)
+		})
+		10-10 00:30:26.453  1403  1403 I WifiConfigurator: Connecting to network with SS
+		ID "MyWiFiName"
+		10-10 00:30:26.455  1403  1574 W WifiManager: com.google.wifisetup attempted cal
+		l to setWifiApEnabled: enabled = false
+		10-10 00:30:26.455   392   813 D WifiService: setWifiEnabled: true pid=1403, uid
+		=1000, package=com.google.wifisetup
+		10-10 00:30:26.458  1403  1574 D WifiConfigurator: Updating existing network 0
+		10-10 00:30:26.481   392   464 D WifiConfigStore: Writing to stores completed in
+		 18 ms.
+		10-10 00:30:26.482   392   464 D WifiStateMachine: connectToUserSelectNetwork ne
+		tId 0, uid 1000, forceReconnect = false
+		10-10 00:30:26.502   392   464 D WifiConfigStore: Writing to stores completed in
+		 15 ms.
+
+So now to be sure just turn off the Raspberry PI, unplug the ethernet cable, and turn on the Raspberry PI. You will see the connection is still done with a new IP and 
 
 # 4. Create first Android Studio Project
 
