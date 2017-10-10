@@ -102,7 +102,9 @@ Replace for valid one:
 		10-10 00:30:26.502   392   464 D WifiConfigStore: Writing to stores completed in
 		 15 ms.
 
-So now to be sure just turn off the Raspberry PI, unplug the ethernet cable, and turn on the Raspberry PI. You will see the connection is still done with a new IP and 
+So now to be sure just turn off the Raspberry PI, unplug the ethernet cable, and turn on the Raspberry PI. You will see the connection is still done with a new IP an
+
+*Toubleshoting: If suddenly the android things seems like is not booting/running in your raspberry after some changes. You may need to create another build using [Android Things Console](https://partner.android.com/things/console/) and upload the iso file into the microSD again.*
 
 # 4. Create first Android Studio Project
 
