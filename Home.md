@@ -61,7 +61,7 @@ In this path you must see the adb.exe tool, which is the [android debug bridge](
 You get a response of that command as : connected to IP-address:5555
 
 The following command will configure you Raspberry Wifi Module to connect to MyWiFiName@MyPassword.
-
+		adb.exeshell am startservice -n com.google.wifisetup/.WifiSetupService -a WifiSetupService.Reset
 		adb.exe shell am startservice -n com.google.wifisetup/.WifiSetupService -a WifiSetupService.Connect -e ssid MyWiFiName -e passphrase MyPassword
 
 any troubleshooting can be done using the following command.
@@ -74,33 +74,15 @@ With this command you can clear logcat in case is required.
 
 So a basic sucessfull run in the CMD can look like this:
 
-Replace for valid one:
- 		C:\Users\gdlommen\AppData\Local\Android\sdk\platform-tools>adb logcat -c
+	.\adb.exe shell am startservice -n com.google.wifisetup/.WifiSetupService -a WifiSetupService.Reset
+	Starting service: Intent { act=WifiSetupService.Reset cmp=com.google.wifisetup/.WifiSetupService }
 
-		C:\Users\gdlommen\AppData\Local\Android\sdk\platform-tools>adb.exe shell am star
-		tservice -n com.google.wifisetup/.WifiSetupService -a WifiSetupService.Connect -
-		e ssid MyWiFiName -e passphrase MyPassword
-		Starting service: Intent { act=WifiSetupService.Connect cmp=com.google.wifisetup
-		/.WifiSetupService (has extras) }
+	.\adb.exe shell am startservice -n com.google.wifisetup/.WifiSetupService -a WifiSetupService.Connect -e ssid 'MyWifi\-SSID' -e passphrase '1D667B1D9B89UgyV'
+	Starting service: Intent { act=WifiSetupService.Connect cmp=com.google.wifisetup/.WifiSetupService (has extras) }
 
-		C:\Users\gdlommen\AppData\Local\Android\sdk\platform-tools>adb logcat | findstr
-		"Wifi"
-		10-10 00:30:26.453  1403  1403 D WifiSetupService: onStartCommand(Intent { act=W
-		ifiSetupService.Connect cmp=com.google.wifisetup/.WifiSetupService (has extras)
-		})
-		10-10 00:30:26.453  1403  1403 I WifiConfigurator: Connecting to network with SS
-		ID "MyWiFiName"
-		10-10 00:30:26.455  1403  1574 W WifiManager: com.google.wifisetup attempted cal
-		l to setWifiApEnabled: enabled = false
-		10-10 00:30:26.455   392   813 D WifiService: setWifiEnabled: true pid=1403, uid
-		=1000, package=com.google.wifisetup
-		10-10 00:30:26.458  1403  1574 D WifiConfigurator: Updating existing network 0
-		10-10 00:30:26.481   392   464 D WifiConfigStore: Writing to stores completed in
-		 18 ms.
-		10-10 00:30:26.482   392   464 D WifiStateMachine: connectToUserSelectNetwork ne
-		tId 0, uid 1000, forceReconnect = false
-		10-10 00:30:26.502   392   464 D WifiConfigStore: Writing to stores completed in
-		 15 ms.
+	10-10 15:52:42.180  1489  1489 V WifiWatcher: Network state changed to CONNECTED
+	10-10 15:52:42.181  1489  1489 V WifiWatcher: SSID changed: "MyWifi-SSID"
+	10-10 15:52:42.182  1489  1556 I WifiConfigurator: Successfully connected to MyWifi-SSID
 
 So now to allow the wifi to connect just unplug the ethernet cable and wait for the Wifi to connect (you may need to reboot the Raspberry Pi)
 
@@ -108,9 +90,9 @@ So now to allow the wifi to connect just unplug the ethernet cable and wait for 
 
 Once the wifi connection is done you will see a screen like the following.
 
-![Android Things Ethernet IP On Raspberry](https://raw.githubusercontent.com/AkilOmmar/AndroidThings_Pi3_ESP8266/master/doc/images/AndroidThings_Rapsberry_Wifi_IP.png)
+![Android Things Wifi IP On Raspberry](https://raw.githubusercontent.com/AkilOmmar/AndroidThings_Pi3_ESP8266/master/doc/images/AndroidThings_Rapsberry_Wifi_IP.png)
 
-*Toubleshoting: If suddenly the android things seems like is not booting/running in your raspberry after some changes. You may need to create another build using [Android Things Console](https://partner.android.com/things/console/) for a previus version (example 0.5.0-devpreview instead of 0.5.1-devpreview) and upload the iso file into the microSD again. Or wait for a new devpreview release with some fixes*
+*Toubleshoting: If suddenly the android things seems like is not booting/running in your raspberry after some changes. You may need to create another build using [Android Things Console](https://partner.android.com/things/console/) for a previus version (example 0.4.1-devpreview instead of 0.5.1-devpreview) and upload the iso file into the microSD again. Or wait for a new devpreview release with some fixes*
 
 # 4. Create first Android Studio Project
 
