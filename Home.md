@@ -1,13 +1,13 @@
-WIP THIS IS JUST THEORY, NEED TO CHECK IT OUT... STILL WAITING FOR MY PI3
+# WELCOME TO ANDROID THINGS ALONG WITH RASPBERRY PI 3
 
-***
-
-# Welcome to the AndroidThings_Pi3_ESP8266 wiki!
-
-- 1. Overview of project
-- 2. Installing Android Studio 
-- 3. Setup Raspberry Pi 3
-- 4. Creating the first android studio project
+- 1 Overview of project
+- 2 Installing Android Studio 
+- 3 Setup Raspberry Pi 3
+- 4 Creating the first android studio project
+.
+WIP
+.
+- Annex
 
 # 1. OVERVIEW OF PROJECT
 
