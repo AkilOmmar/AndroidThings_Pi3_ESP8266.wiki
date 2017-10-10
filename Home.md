@@ -1,15 +1,18 @@
 # WELCOME TO ANDROID THINGS ALONG WITH RASPBERRY PI 3
 
 - 1 Overview of project
-- 2 Installing Android Studio 
-- 3 Setup Raspberry Pi 3
-- 4 Creating the first android studio project
-- Work In Progress
+- 2 Setup Of Basics
+ - 1 Installing Android Studio 
+ - 2 Setup Raspberry Pi 3
+ - 3 Creating the first android studio project
+- 3 Work In Progress
 - Annex
 
 # 1. OVERVIEW OF PROJECT
 
 The main objective of this project is to have the first overview over Android Things using Android Studio IDE in Windows 8.1 working along with Raspberry Pi 3, including a basic IOT Wifi connectivity using ESP8266 module to turn on/off a led
+
+![IOT Basic Project](https://raw.githubusercontent.com/AkilOmmar/AndroidThings_Pi3_ESP8266/master/doc/images/IOTBasicLearningProject.png)
 
 The official android web page for [Android Things](https://developer.android.com/things/preview/index.html)
 
