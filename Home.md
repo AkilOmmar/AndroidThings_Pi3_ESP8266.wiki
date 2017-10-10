@@ -48,7 +48,7 @@ Basically you need to have Wind32DiskImager to prepare the microSD and flash in 
 
 - After you have the ip you can connect to the raspsberry pi and configure the WiFi module to avoid the need of ethernet cable, so you need to execute the following commands.
 
-To connect to the device in android studio, click in SDK Manager and go to the SDK Tools tab and make sure the Android SDK Platform Tools is installed (should be installed by default, but better be sure). Take note of the Android SDK Location in my case *C:\Users\gdlommen\AppData\Local\Android\Sdk*
+In android studio, click in SDK Manager and go to the SDK Tools tab and make sure the Android SDK Platform Tools is installed (should be installed by default, but better be sure). Take note of the Android SDK Location in my case *C:\Users\gdlommen\AppData\Local\Android\Sdk*
 
 Open a CMD/Bash/PowerShell and go to the Android SDK Location
 
