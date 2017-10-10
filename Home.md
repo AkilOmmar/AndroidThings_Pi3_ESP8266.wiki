@@ -4,9 +4,7 @@
 - 2 Installing Android Studio 
 - 3 Setup Raspberry Pi 3
 - 4 Creating the first android studio project
-.
-WIP
-.
+- Work In Progress
 - Annex
 
 # 1. OVERVIEW OF PROJECT
