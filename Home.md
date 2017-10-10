@@ -200,7 +200,29 @@ You can use the template provided by android things web page too [New Project Te
 
 
 3. Now we can build the project
-4. To install into the Raspberry pi 3, first connect the raspberry Pi to your laptop using the USB, then we must click in Run and when device selection prompts select the raspberry one.
+
+4. To install into the Raspberry pi 3, first turn on the raspberry Pi 3 (Assuming you have configured to work perfectly using the same network as your laptop Android Studio is connected to)
+
+5. From Android Studio Open the Android Device Monitor.
+
+![Opening Android Device Monitor](https://raw.githubusercontent.com/AkilOmmar/AndroidThings_Pi3_ESP8266/master/doc/images/AndroidStudio/OpeningAndroid_Device_Monitor.png)
+
+![Android Device Monitor Empty](https://raw.githubusercontent.com/AkilOmmar/AndroidThings_Pi3_ESP8266/master/doc/images/AndroidStudio/AndroidDeviceMonitor_Empty.png)
+
+6. Now you will have to use again de adb to connect to the raspberry pi 3, using the wifi IP.
+
+		.\adb.exe connect <WifiIP>
+		connected to <WifiIP>:5555
+
+7. Now in your Android Device Monitor, you will be able to see the Raspberry Pi data with name google-iot_rpi3-<WifiIP>:5555 and with status online
+
+![Android Device Monitor Connected Pi3](https://raw.githubusercontent.com/AkilOmmar/AndroidThings_Pi3_ESP8266/master/doc/images/AndroidStudio/AndroidDeviceMonitor_ConnectedToPi3.png)
+
+8. Now in android Studio when you click in Run App you will see the Pi3 device ready to be used under the connected devices section
+
+![Android Run Connected Pi3](https://raw.githubusercontent.com/AkilOmmar/AndroidThings_Pi3_ESP8266/master/doc/images/AndroidStudio/RunApp_Pi3Connected.png)
+
+9. So just click ok to run your app
 
 
 # ANNEX
