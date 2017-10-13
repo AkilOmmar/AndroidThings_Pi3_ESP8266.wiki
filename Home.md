@@ -125,9 +125,6 @@ You can use the template provided by android things web page too [New Project Te
 	<manifest xmlns:android="http://schemas.android.com/apk/res/android"
 		package="com.akilommar.templatebasicsfor_androidthings">
 
-		<!--1.  We need to specify tp use the android things library -->
-		<uses-library android:name="com.google.android.things"/>
-
 		<application
 			android:allowBackup="true"
 			android:icon="@mipmap/ic_launcher"
@@ -135,6 +132,8 @@ You can use the template provided by android things web page too [New Project Te
 			android:roundIcon="@mipmap/ic_launcher_round"
 			android:supportsRtl="true"
 			android:theme="@style/AppTheme">
+			<!--1.  We need to specify tp use the android things library -->
+			<uses-library android:name="com.google.android.things"/>
 			<activity android:name=".MainActivity">
 				<!-- Launch activity as default from Android Studio -->
 				<intent-filter>
