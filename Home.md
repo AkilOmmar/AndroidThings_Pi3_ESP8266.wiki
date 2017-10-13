@@ -5,10 +5,13 @@
 	- 2.1 Installing Android Studio 
 	- 2.2 Setup Raspberry Pi 3
 	- 2.3 Creating the first android studio project
-- 3 Work In Progress
+- 3 Creating the IOT Project 
+	- 3.1 Proof Of Concepts
+		- 3.1.1 Raspberry PI with Android Things POC (Push Button And Led)
+		- 3.1.2 ESP8266 POC (WIP)
 - Annex
 
-# 1. OVERVIEW OF PROJECT
+# 1. Overview of Project
 
 The main objective of this project is to have the first overview over Android Things using Android Studio IDE in Windows 8.1 working along with Raspberry Pi 3, including a basic IOT Wifi connectivity using ESP8266 module to turn on/off a led
 
@@ -16,11 +19,12 @@ The main objective of this project is to have the first overview over Android Th
 
 The official android web page for [Android Things](https://developer.android.com/things/preview/index.html)
 
-# 2. Installing Android Studio
+# 2. Setup Of Basics
+## 2.1 Installing Android Studio
 
 Download from [Developer Android](https://developer.android.com/studio/index.html)
 
-# 3. Setup Raspberry Pi 3
+## 2.2 Setup Raspberry Pi 3
 
 - First we need to create a project in the Android Things Console targeting the Raspberry 3 in [Android Things Console](https://partner.android.com/things/console/)
 
@@ -97,7 +101,7 @@ Once the wifi connection is done you will see a screen like the following.
 
 *Toubleshoting: If suddenly the android things seems like is not booting/running in your raspberry after some changes. You may need to create another build using [Android Things Console](https://partner.android.com/things/console/) for a previus version (example 0.4.1-devpreview instead of 0.5.1-devpreview) and upload the iso file into the microSD again. Or wait for a new devpreview release with some fixes*
 
-# 4. Create first Android Studio Project
+## 2.3 Create first Android Studio Project
 
 You can use the template provided by android things web page too [New Project Template](https://github.com/androidthings/new-project-template)
 
@@ -235,6 +239,12 @@ Be sure all the time the pi3 is displayed in the Android Device Monitor all the 
 So the basic "Hello World" running in the raspberry Pi 3 looks like the following.
 
 ![Hello World Running on Pi3](https://raw.githubusercontent.com/AkilOmmar/AndroidThings_Pi3_ESP8266/master/doc/images/AndroidStudio/HelloWorld_runningPi3.jpg)
+
+# 3 Creating the IOT Project 
+## 3.1 Proof Of Concepts
+### 3.1.1 Raspberry PI with Android Things POC (Push Button And Led)
+1. WIP
+![Raspberry Pi 3 POC Schematic](https://raw.githubusercontent.com/AkilOmmar/AndroidThings_Pi3_ESP8266/master/rpi3_androidthings_basic_schematic/RPI3_AndroidThings_Basic_Schematic.png)
 
 # ANNEX
 ## Drivers for Sensors to use in the Raspberry Pi 3
