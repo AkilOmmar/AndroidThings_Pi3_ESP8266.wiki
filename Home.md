@@ -7,8 +7,8 @@
 	- 2.3 Creating the first android studio project
 - 3 Creating the IOT Project 
 	- 3.1 Proof Of Concepts
-		- 3.1.1 Raspberry PI with Android Things POC (Push Button And Led)
-		- 3.1.2 ESP8266 POC (WIP)
+		- 3.1.1 Raspberry PI with Android Things POC (Push Button And Led) **(WIP)**
+		- 3.1.2 ESP8266 POC **(WIP)**
 - Annex
 
 # 1. Overview of Project
@@ -243,7 +243,8 @@ So the basic "Hello World" running in the raspberry Pi 3 looks like the followin
 # 3 Creating the IOT Project 
 ## 3.1 Proof Of Concepts
 ### 3.1.1 Raspberry PI with Android Things POC (Push Button And Led)
-1. WIP
+1. **WORK IN PROGRESS**
+
 ![Raspberry Pi 3 POC Schematic](https://raw.githubusercontent.com/AkilOmmar/AndroidThings_Pi3_ESP8266/master/rpi3_androidthings_basic_schematic/RPI3_AndroidThings_Basic_Schematic.png)
 
 # ANNEX
